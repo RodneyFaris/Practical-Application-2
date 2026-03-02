@@ -88,6 +88,4 @@ Several regression models were tested to predict vehicle prices using features s
 
 The best-performing model produced the most accurate price predictions.
 
----
 
-# Repository Structure
